@@ -67,12 +67,12 @@
     "type": "git",
     "url": "git+https://github.com/benjamineruvieru/react-native-credentials-manager.git"
   },
-  "author": "Benjamin <benjamineruvieru@gmail.com> (https://github.com/benjamineruvieru)",
+  "author": "Benjamin Eruvieru <benjamineruvieru@gmail.com> (https://github.com/benjamineruvieru)",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/benjamineruvieru/react-native-credentials-manager/issues"
   },
-  "homepage": "https://docs.benjamineruvieru.com/docs/react-native-credentials-manager/",
+  "homepage": "https://docs.benjamineruvieru.com.ng/docs/react-native-credentials-manager/",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },

@@ -35,7 +35,7 @@ A React Native library that implements the [Credential Manager](https://develope
 | Third-party Sign In       | ✅ Google Sign In         | ✅ Apple Sign In                  |
 
 > [!IMPORTANT]
-> 📚 **Documentation has moved!** The complete documentation is now available at [https://docs.benjamineruvieru.com/docs/react-native-credentials-manager/](https://docs.benjamineruvieru.com/docs/react-native-credentials-manager/)
+> 📚 **Documentation has moved!** The complete documentation is now available at [https://docs.benjamineruvieru.com.ng/docs/react-native-credentials-manager/](https://docs.benjamineruvieru.com.ng/docs/react-native-credentials-manager/)
 
 > [!NOTE] > **iOS Implementation**: This library strictly follows Apple's Authentication Services framework. Manual password storage is not supported on iOS as it's not part of Apple's official Authentication Services APIs. Use AutoFill passwords instead.
 
